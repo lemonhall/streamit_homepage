@@ -79,3 +79,7 @@ docker push lemonhall/streamlit:v1
 
 * 按照上面的配置反向代理，否则ws跑不起来
 * [[SOLVED] Websocket setup on Synology](https://vaultwarden.discourse.group/t/solved-websocket-setup-on-synology/116/8)
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
